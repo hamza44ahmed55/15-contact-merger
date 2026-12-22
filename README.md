@@ -15,7 +15,7 @@ other row. That is the same set a mail server keeps for blocked senders, the sam
 one a phone's dialler uses to find a number, and the same one behind "you already
 have this contact" in any address book.
 
-Live page: *(added once the page is serving)*
+Live page: https://hamza44ahmed55.github.io/15-contact-merger/
 
 ## What it does
 
